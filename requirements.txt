@@ -1,0 +1,26 @@
+flask
+flask-cors
+
+numpy
+sounddevice
+soundfile
+librosa
+noisereduce
+
+torch
+silero-vad
+faster-whisper
+
+
+
+flask, flask-cors → Backend API
+
+sounddevice, soundfile → Microphone input
+
+librosa, numpy → Audio processing
+
+noisereduce → Noise filtering
+
+torch, silero-vad → Voice activity detection
+
+faster-whisper → Speech-to-text model
